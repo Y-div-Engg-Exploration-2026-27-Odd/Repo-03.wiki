@@ -1,0 +1,26 @@
+* 4.1 Establishing functions
+Here is the cleaned, properly aligned, and completed mapping table. The stray text in row 20 under the designer perspective ("wax delivery") has been replaced with a proper technical function matching the user requirement.
+
+| Sl. No. | Functions from User Perspective | Functions from Designer Perspective |
+| 1 | Insert footwear comfortably | Detect object presence via sensors |
+| 2 | Trigger cycle automatically | Convert electrical energy into mechanical energy |
+| 3| Remove loose surface dust | Regulate shaft angular velocity |
+| 4 | Deliver controlled polish | Meter fluid/wax delivery systems |
+| 5 | Spread polish evenly | Transmit torque across multiple brush shafts |
+| 6 | Produce a uniform shine | Limit applied contact torque and pressure |
+| 7 | Complete operation quickly | Condition incoming electrical power and optimize execution timing |
+| 8 | Keep hands clean | Execute timed automated process sequence |
+| 9 | Protect clothing and socks | Capture airborne particulates and splatter |
+| 10 | Accommodate multiple shoe sizes | Accommodate geometric variability |
+| 11 | Provide stable balance | Dissipate motor thermal load safely |
+| 12 | Indicate operational status | Isolate mechanical vibrations and provide visual feedback |
+| 13 | Operate safely without injury | Enclose pinch points and revolving parts |
+| 14 | Maintain quiet operation | Provide electrical grounding and acoustic/vibration insulation |
+| 15 | Indicate low polish reservoir | Withstand solvent chemical attack |
+| 16 | Refill polish easily | Support dynamic structural loads and modular reservoirs |
+| 17 | Clean and empty debris simply | Enable modular component replacement and easy access |
+| 18 | Support easy relocation | Implement emergency power cut-off and lightweight chassis design |
+| 19| Prevent scuffing of delicate leather | Optimize contact material hardness and minimize structural deflection |
+| 20 | Operate intuitively for first-time users | Implement zero-calibration autonomous control logic |
+
+<img width="1124" height="834" alt="image" src="https://github.com/user-attachments/assets/043a964e-2737-4bd7-a68d-346378500661" />
