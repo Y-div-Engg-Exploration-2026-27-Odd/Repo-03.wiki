@@ -32,9 +32,14 @@
 * 4.4 Generated concepts
 [[<img width="2206" height="204" alt="Screenshot 2026-10-11 154319" src="https://github.com/user-attachments/assets/dde7dd0e-de3c-47fd-99d0-1be4647ed0d4" />]]
 ** Design 1
+[[<img width="1200" height="1600" alt="WhatsApp Image 2026-10-11 at 10 39 01 PM" src="https://github.com/user-attachments/assets/50efaf24-b39a-468d-9cfb-d4a802ebe81b" />]]
 
 ** Design 2
+[[<img width="1200" height="1600" alt="WhatsApp Image 2026-10-11 at 10 41 35 PM" src="https://github.com/user-attachments/assets/8e4de619-701d-4146-b55c-e854e9f9a2c7" />]]
 
 ** Design 3
+[[<img width="1200" height="1600" alt="WhatsApp Image 2026-10-11 at 10 41 01 PM" src="https://github.com/user-attachments/assets/cdf2b9ea-94b5-4b32-9d19-9b90fb1f29f1" />]]
 
 ** Design 4
+[[<img width="1200" height="1600" alt="WhatsApp Image 2026-10-11 at 10 41 42 PM" src="https://github.com/user-attachments/assets/0986cd56-5e0d-4936-a8d3-227505610e69" />]]
+
