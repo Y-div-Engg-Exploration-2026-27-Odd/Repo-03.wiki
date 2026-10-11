@@ -40,6 +40,9 @@
 ** 5.2 SELECTED DESIGN
 [[url]]
 
+** 5.3 PRODUCT ARCHITECTURE
+[[url][text]]
+
 ** 5.3 FUNCTION CLUSTERING 
 [[url]]
 
