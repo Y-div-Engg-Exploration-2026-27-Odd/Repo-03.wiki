@@ -1,0 +1,107 @@
+**Need statement:**
+Busy professionals need an effortless and quick way to maintain clean, polished footwear throughout the workday because manual shoe shining is time-consuming, messy, and impractical while on the go.
+
+---
+
+### 1.1 Question and answer
+
+**Table 1: Questions and answers**
+
+| Sl.No | Questions | Answer | Objective/Function/Constraint |
+| --- | --- | --- | --- |
+| 1. | What is the main goal of the machine? | To polish shoe with very little manual effort | Objective |
+| 2. | How will the shoe polishing machine know when a shoe is placed inside? | The shoe is sensed by the IR sensor | Function |
+| 3. | What is the budget for shoe polishing machine ? | The budget is around RS 5000 | Constraint |
+| 4. | what is the time duration to polish a pair of shoe ? | It takes around 60 to 120 seconds | Constraint |
+| 5. | Is the machine automatic,manual or semiautomatic ? | It is semi automatic | Constraint |
+| 6. | What is the electrical input and power consumption? | The unit will operate on 220–240 V, 50 Hz or a 12 V/24 V DC stepped-down adapter drawing 60–100 W total power | Constraint |
+| 7. | What are the dimensions for the machine? | 500 mm (L) × 350 mm (W) × 300 mm (H) | Constraint |
+| 8. | How does the system removes surface dust before polishing? | Roller brush spins over the shoe surface for the 5 to 10 seconds | Function |
+| 9. | Is the machine beginer friendly ? | yes it is with no manual button pressing or calibration required. | Objective |
+| 10. | what is the weight of the shoe polishing mashine | It is less than 10KG | Constraint |
+| 11. | How durable should it be? | It should be long lasting | Objective |
+| 12. | How will polish be applied? | A dispenser or applicator brush transfers polish onto the shoe. | Function |
+| 13. | How will the polish be spread evenly? | A rotating or oscillating brush spreads the polish across the surface | Function |
+| 14. | How will the shine be produced | A soft buffing brush or cloth wheel rubs the surface to a gloss. | Function |
+| 15. | What materials can be used? | Locally available, low-cost materials that resist polish and moisture, such as wood, mild steel, or plastic. | Constraint |
+| 16. | How will it handle different shoe sizes? | An adjustable holder and brush position that fits different sizes | Constraint |
+| 17. | How does the system generate and transfer mechanical power to the brushes? | Converting electrical energy into rotary motion to drive the brush shafts at the required cleaning speed | Function |
+| 18. | What is the time limit for building it? | It must be designed and completed within the semester | Constraint |
+| 19. | What quality of polish is expected? | Even, streak-free shine on the whole shoe surface every time. | Objective |
+| 20. | How safe should it be for the user and the shoe? | No risk of injury or damage to the shoe, with no exposed moving parts. | Constraint |
+
+---
+
+### 1.2 Basic Survey and requirements
+
+**Table 2: Observation from a literature survey**
+
+| Sl.No | Observation from Surveys | Requirements |
+| --- | --- | --- |
+| 1. | Weight & Portability | The machine must weigh under 10 kg for easy handling and mobility. |
+| 2. | Operation Time | Complete polishing process must take between 60 to 120 seconds per pair. |
+| 3. | Cost | Machine should be fabricated within a strict budget of Rs 5000. |
+| 4. | Durability & Materials | Materials must be low-cost, durable, and resistant to moisture and polish (e.g., wood, mild steel, plastic). |
+| 5. | Adaptability | System must adjust to accommodate standard shoe sizes (UK 6 to UK 11). |
+| 6. | User Safety | Design must have no exposed moving parts to prevent user injury or footwear damage. |
+
+---
+
+### 1.3 Identifying Client's Objectives
+
+**Step 1: Prepare a list of design objectives**
+
+**Table 3: Objectives identified**
+
+| Sl.No | Objectives |
+| --- | --- |
+| 01 | Polish shoes effectively with minimal manual effort. |
+| 02 | Machine should be beginner-friendly with no calibration required. |
+| 03 | Machine should be durable, reliable, and long-lasting. |
+| 04 | Deliver an even, smooth, and streak-free shine every time. |
+
+**Problem definition version 1.1 :-**
+Design a shoe polishing system that can polish shoes effectively with minimal manual effort, delivering an even, streak-free shine while being beginner-friendly, durable, and reliable for long-term use.
+
+---
+
+### 1.4 Identify constraints
+
+**Step 1: Prepare a list of design constraints**
+
+**Table 4: Identified Constraints**
+
+| Sl.No | Constraints |
+| --- | --- |
+| 01 | Machine must be semi-automatic. |
+| 02 | Total weight must be less than 10 kg. |
+| 03 | Maximum dimensions of 500 mm (L) × 350 mm (W) × 300 mm (H). |
+| 04 | Cycle time must be within 60 to 120 seconds per pair of shoes. |
+| 05 | Total budget must not exceed Rs 5000. |
+| 06 | Power consumption must be 60–100 W operating on 220–240 V AC or 12 V/24 V DC adapter. |
+| 07 | Must fit standard shoe sizes (UK 6 to UK 11). |
+| 08 | Fabrication must be completed within the academic semester. |
+| 09 | Must be made of moisture- and polish-resistant materials with zero exposed moving parts for safety. |
+
+**Problem definition version 1.2 :-**
+Design a semi-automatic shoe polishing machine that provides an even, streak-free shine with minimal manual effort, while being beginner-friendly and durable. The machine must weigh under 10 kg, fit within dimensions of 500 × 350 × 300 mm, operate on 60–100 W power, fit shoe sizes UK 6–11, complete a cycle within 60–120 seconds, ensure complete user safety with no exposed moving parts, and be fabricated within a budget of Rs. 5000 within the semester.
+
+---
+
+### 1.5 Establish Functions
+
+**Step 1: Prepare a list of design functions**
+
+**Table 5: Identified Functions**
+
+| Sl.No | Functions |
+| --- | --- |
+| 01 | Detect shoe presence automatically using an IR sensor. |
+| 02 | Convert electrical energy into rotary motion via motor to drive brush shafts. |
+| 03 | Remove surface dust using a high-speed roller brush (5 to 10 seconds). |
+| 04 | Dispense polish automatically/mechanically onto the shoe surface. |
+| 05 | Spread polish uniformly using rotating or oscillating brushes. |
+| 06 | Buff the shoe surface using soft cloth wheels to achieve a high-gloss finish. |
+
+**Problem definition version 1.3 :-**
+Design and fabricate a semi-automatic shoe polishing system that provides a streak-free, glossy shine with minimal manual effort and beginner-friendly operation. The system must automatically detect shoe placement using an IR sensor, drive motor-powered brush shafts to clean dust (5–10 seconds), dispense polish, distribute it evenly via rotating/oscillating brushes, and buff the shoe to a high gloss—all within a total cycle time of 60 to 120 seconds per pair. The unit must weigh under 10 kg, fit within 500 × 350 × 300 mm dimensions, consume 60–100 W power, accommodate shoe sizes UK 6–11, feature enclosed safety components, and be completed within the semester on a budget under Rs. 5,000.
