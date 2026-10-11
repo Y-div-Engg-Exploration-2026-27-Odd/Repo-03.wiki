@@ -30,7 +30,7 @@ Table 1: Questions and answers
 
 
 
-**  1.2 Basic Survey and requirements
+**  3.2 Basic Survey and requirements
 
 Table 2: Observation from a literature survey
 
@@ -44,7 +44,7 @@ Table 2: Observation from a literature survey
 
 ** 3.3 Identifying Client's Objectives
 
-*** Table 3: Objectives identified
+ Table 3: Objectives identified
 
 | Sl.No | Objectives |
 | 01 | Polish shoes effectively with minimal manual effort. |
@@ -57,10 +57,10 @@ Design a shoe polishing system that can polish shoes effectively with minimal ma
 
 
 
-### 1.4 Identify constraints
+**  3.4 Identify constraints
 
 
-**Table 4: Identified Constraints
+Table 4: Identified Constraints
 
 | Sl.No | Constraints |
 | 01 | Machine must be semi-automatic. |
@@ -73,15 +73,15 @@ Design a shoe polishing system that can polish shoes effectively with minimal ma
 | 08 | Fabrication must be completed within the academic semester. |
 | 09 | Must be made of moisture- and polish-resistant materials with zero exposed moving parts for safety. |
 
-**Problem definition version 1.2 :-**
+Problem definition version 1.2 :-
 Design a semi-automatic shoe polishing machine that provides an even, streak-free shine with minimal manual effort, while being beginner-friendly and durable. The machine must weigh under 10 kg, fit within dimensions of 500 × 350 × 300 mm, operate on 60–100 W power, fit shoe sizes UK 6–11, complete a cycle within 60–120 seconds, ensure complete user safety with no exposed moving parts, and be fabricated within a budget of Rs. 5000 within the semester.
 
 
-### 1.5 Establish Functions
+**  1.5 Establish Functions
 
 
 
-**Table 5: Identified Functions
+Table 5: Identified Functions
 
 | Sl.No | Functions |
 | 01 | Detect shoe presence automatically using an IR sensor. |
