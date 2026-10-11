@@ -42,7 +42,7 @@ Table 2: Observation from a literature survey
 | 5. | Adaptability | System must adjust to accommodate standard shoe sizes (UK 6 to UK 11). |
 | 6. | User Safety | Design must have no exposed moving parts to prevent user injury or footwear damage. |
 
-* 3.3 Identifying Client's Objectives
+* 3.3 Identify Client's Objectives
 
  Table 3: Objectives identified
 
