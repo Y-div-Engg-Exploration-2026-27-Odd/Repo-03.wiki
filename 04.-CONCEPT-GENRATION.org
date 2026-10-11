@@ -1,5 +1,5 @@
 * 4.1 Establishing functions
-Here is the cleaned, properly aligned, and completed mapping table. The stray text in row 20 under the designer perspective ("wax delivery") has been replaced with a proper technical function matching the user requirement.
+
 
 | Sl. No. | Functions from User Perspective | Functions from Designer Perspective |
 | 1 | Insert footwear comfortably | Detect object presence via sensors |
@@ -23,4 +23,18 @@ Here is the cleaned, properly aligned, and completed mapping table. The stray te
 | 19| Prevent scuffing of delicate leather | Optimize contact material hardness and minimize structural deflection |
 | 20 | Operate intuitively for first-time users | Implement zero-calibration autonomous control logic |
 
-<img width="1124" height="834" alt="image" src="https://github.com/user-attachments/assets/043a964e-2737-4bd7-a68d-346378500661" />
+* 4.2 Function Tree 
+[[<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/e319048e-99ad-4913-ae16-3423f3b5ff65" />]]
+
+* 4.3 Morphological Chart
+[[<img width="1124" height="834" alt="image" src="https://github.com/user-attachments/assets/043a964e-2737-4bd7-a68d-346378500661" />]]
+
+* 4.4 Generated concepts
+[[<img width="2206" height="204" alt="Screenshot 2026-10-11 154319" src="https://github.com/user-attachments/assets/dde7dd0e-de3c-47fd-99d0-1be4647ed0d4" />]]
+** Design 1
+
+** Design 2
+
+** Design 3
+
+** Design 4
