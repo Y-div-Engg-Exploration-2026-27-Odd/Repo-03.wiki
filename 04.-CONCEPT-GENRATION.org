@@ -24,7 +24,7 @@
 | 20 | Operate intuitively for first-time users | Implement zero-calibration autonomous control logic |
 
 * 4.2 Function Tree 
-[[<img width="2752" height="1536" alt="function tree" src="https://github.com/user-attachments/assets/05528e0f-38de-40c4-882d-198c888eb95f" />]]
+[[<img width="1280" height="714" alt="WhatsApp Image 2026-10-13 at 2 36 21 PM" src="https://github.com/user-attachments/assets/7f9e4e07-b298-49b2-b88c-43939170b6c8" />]]
 
 * 4.3 Morphological Chart
 [[<img width="1124" height="834" alt="image" src="https://github.com/user-attachments/assets/043a964e-2737-4bd7-a68d-346378500661" />]]
