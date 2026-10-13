@@ -44,6 +44,66 @@
 [[url][text]]
 
 ** 5.4 FUNCTION CLUSTERING 
-[[url]]
+[[<img width="2752" height="1536" alt="function clusturing" src="https://github.com/user-attachments/assets/dc47258e-a321-4897-b8c9-8b3dc6994c5d" />]]
 
 ** 5.4 INTERACTION BETWEEN SUBSYSTEM
+***  Activity 2.2 : Subsystem List
+
+| SL. No. | Subsystem                   |
+|---------+-----------------------------|
+|       1 | Sensing Subsystem           |
+|       2 | Dust Removal Subsystem      |
+|       3 | Polish Dispensing Subsystem |
+|       4 | Buffing Subsystem           |
+|       5 | Drive & Motion Subsystem    |
+|       6 | Electrical Subsystem        |
+
+***  Activity 3 : Interaction Details
+
+****  Subsystem 1 (Sensing)
+
+| Subsystem 1 (Sensing) | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Interaction Details                                                                    |
+|-----------------------+-------------+-------------+-------------+-------------+-------------+----------------------------------------------------------------------------------------|
+| Spatial               |             |             |             |             | ✓           | Physically mounted in the console and wired to the main electrical control board (S6). |
+| Data                  |             |             |             |             | ✓           | Sends the optical trigger signal (shoe detection) to the electrical controller (S6).   |
+| Material              |             |             |             |             |             | No physical material is transferred.                                                   |
+
+****  Subsystem 2 (Dust Removal)
+
+| Subsystem 2 (Dust Removal) | Subsystem 1 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Interaction Details                                                                 |
+|----------------------------+-------------+-------------+-------------+-------------+-------------+-------------------------------------------------------------------------------------|
+| Spatial                    |             |             | ✓           | ✓           |             | Mounted on the same motor drive shaft (S5), directly adjacent to the buffing pads (S4). |
+| Data                       |             |             |             |             |             | Purely mechanical operation; no data transfer.                                      |
+| Material                   |             |             |             |             |             | No material transfer between subsystems (it removes external dirt from the shoe).   |
+
+****  Subsystem 3 (Polish Dispensing)
+
+| Subsystem 3 (Polish Dispensing) | Subsystem 1 | Subsystem 2 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Interaction Details                                                                                 |
+|---------------------------------+-------------+-------------+-------------+-------------+-------------+-----------------------------------------------------------------------------------------------------|
+| Spatial                         |             |             | ✓           |             | ✓           | Positioned directly above the buffing pads (S4) and physically wired to the electrical system (S6). |
+| Data                            |             |             |             |             | ✓           | Receives a 1-second electrical pulse command from the controller (S6) to actuate the pump.          |
+| Material                        |             |             | ✓           |             |             | Dispenses liquid/wax polish downward directly onto the buffing pads (S4).                           |
+
+****  Subsystem 4 (Buffing)
+
+| Subsystem 4 (Buffing) | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 5 | Subsystem 6 | Interaction Details                                                                         |
+|-----------------------+-------------+-------------+-------------+-------------+-------------+---------------------------------------------------------------------------------------------|
+| Spatial               |             | ✓           | ✓           | ✓           |             | Mounted on the drive shaft (S5), next to dust brushes (S2), and beneath the dispenser (S3). |
+| Data                  |             |             |             |             |             | Purely mechanical operation; no data transfer.                                              |
+| Material              |             |             | ✓           |             |             | Receives and absorbs the dispensed polish from the dispensing unit (S3) to spread it.       |
+
+****  Subsystem 5 (Drive & Motion)
+
+| Subsystem 5 (Drive & Motion) | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 6 | Interaction Details                                                                       |
+|------------------------------+-------------+-------------+-------------+-------------+-------------+-------------------------------------------------------------------------------------------|
+| Spatial                      |             | ✓           |             | ✓           | ✓           | Mechanically coupled to the brush assemblies (S2, S4) and wired to the power supply (S6). |
+| Data                         |             |             |             |             | ✓           | Receives power and motor timing control logic from the electrical subsystem (S6).         |
+| Material                     |             | ✓           |             | ✓           |             | Transfers mechanical/kinetic energy (rotational force) to drive the brushes (S2, S4).     |
+
+****  Subsystem 6 (Electrical)
+
+| Subsystem 6 (Electrical) | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Interaction Details                                                                            |
+|--------------------------+-------------+-------------+-------------+-------------+-------------+------------------------------------------------------------------------------------------------|
+| Spatial                  | ✓           |             | ✓           |             | ✓           | Physically wired via harnesses to the sensors (S1), polish pump (S3), and drive motors (S5).   |
+| Data                     | ✓           |             | ✓           |             | ✓           | Processes input trigger data from sensors (S1) and sends automated logic signals to S3 and S5. |
+| Material                 | ✓           |             | ✓           |             | ✓           | Transfers electrical energy (voltage/current) to power the active components (S1, S3, S5).     |
