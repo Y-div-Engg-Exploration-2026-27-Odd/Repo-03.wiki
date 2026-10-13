@@ -41,7 +41,7 @@
 [[<img width="1200" height="1600" alt="WhatsApp Image 2026-10-11 at 10 41 01 PM" src="https://github.com/user-attachments/assets/d9300cf7-ed14-4143-b778-9b1412a65b2c" />]]
 
 ** 5.3 PRODUCT ARCHITECTURE
-[[url][text]]
+[[<img width="2400" height="1792" alt="DASFA" src="https://github.com/user-attachments/assets/a91d7973-46b5-4fc7-9498-047bbc50a187" />]]
 
 ** 5.4 FUNCTION CLUSTERING 
 [[<img width="2752" height="1536" alt="function clusturing" src="https://github.com/user-attachments/assets/dc47258e-a321-4897-b8c9-8b3dc6994c5d" />]]
