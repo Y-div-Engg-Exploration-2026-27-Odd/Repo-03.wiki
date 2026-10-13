@@ -4,24 +4,24 @@
 | Sl. No. | Functions from User Perspective | Functions from Designer Perspective |
 | 1 | Insert footwear comfortably | Detect object presence via sensors |
 | 2 | Trigger cycle automatically | Convert electrical energy into mechanical energy |
-| 3| Remove loose surface dust | Regulate shaft angular velocity |
+| 3 | Remove loose surface dust | Regulate shaft angular velocity |
 | 4 | Deliver controlled polish | Meter fluid/wax delivery systems |
 | 5 | Spread polish evenly | Transmit torque across multiple brush shafts |
 | 6 | Produce a uniform shine | Limit applied contact torque and pressure |
-| 7 | Complete operation quickly | Condition incoming electrical power and optimize execution timing |
-| 8 | Keep hands clean | Execute timed automated process sequence |
-| 9 | Protect clothing and socks | Capture airborne particulates and splatter |
-| 10 | Accommodate multiple shoe sizes | Accommodate geometric variability |
-| 11 | Provide stable balance | Dissipate motor thermal load safely |
-| 12 | Indicate operational status | Isolate mechanical vibrations and provide visual feedback |
-| 13 | Operate safely without injury | Enclose pinch points and revolving parts |
-| 14 | Maintain quiet operation | Provide electrical grounding and acoustic/vibration insulation |
-| 15 | Indicate low polish reservoir | Withstand solvent chemical attack |
-| 16 | Refill polish easily | Support dynamic structural loads and modular reservoirs |
-| 17 | Clean and empty debris simply | Enable modular component replacement and easy access |
-| 18 | Support easy relocation | Implement emergency power cut-off and lightweight chassis design |
-| 19| Prevent scuffing of delicate leather | Optimize contact material hardness and minimize structural deflection |
-| 20 | Operate intuitively for first-time users | Implement zero-calibration autonomous control logic |
+| 7 | Keep hands clean | Condition incoming electrical power and optimize execution timing |
+| 8 | Operate safely without injury | Execute timed automated process sequence |
+| 9 | Operate intuitively for first-time users | Capture airborne particulates and splatter |
+| 10 | — | Accommodate geometric variability |
+| 11 | — | Dissipate motor thermal load safely |
+| 12 | — | Isolate mechanical vibrations and provide visual feedback |
+| 13 | — | Enclose pinch points and revolving parts |
+| 14 | — | Provide electrical grounding and acoustic/vibration insulation |
+| 15 | — | Withstand solvent chemical attack |
+| 16 | — | Support dynamic structural loads and modular reservoirs |
+| 17 | — | Enable modular component replacement and easy access |
+| 18 | — | Implement emergency power cut-off and lightweight chassis design |
+| 19 | — | Optimize contact material hardness and minimize structural deflection |
+| 20 | — | Implement zero-calibration autonomous control logic |
 
 * 4.2 Function Tree 
 [[<img width="1280" height="714" alt="WhatsApp Image 2026-10-13 at 2 36 21 PM" src="https://github.com/user-attachments/assets/7f9e4e07-b298-49b2-b88c-43939170b6c8" />]]
