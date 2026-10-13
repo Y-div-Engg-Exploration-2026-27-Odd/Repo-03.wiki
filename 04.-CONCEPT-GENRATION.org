@@ -10,7 +10,7 @@
 | 6 | Produce a uniform shine | Limit applied contact torque and pressure |
 | 7 | Keep hands clean | Condition incoming electrical power and optimize execution timing |
 | 8 | Operate safely without injury | Execute timed automated process sequence |
-| 9 | Operate intuitively for first-time users | Capture airborne particulates and splatter |
+| 9 | Operate easily for first-time users | Capture airborne particulates and splatter |
 | 10 | — | Accommodate geometric variability |
 | 11 | — | Dissipate motor thermal load safely |
 | 12 | — | Isolate mechanical vibrations and provide visual feedback |
