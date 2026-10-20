@@ -10,19 +10,19 @@ Table 1: Questions and answers
 | Sl.No | Questions | Answer | Objective/Function/Constraint |
 | 1. | What is the main goal of the machine? | To polish shoe with very little manual effort | Objective |
 | 2. | How will the shoe polishing machine know when a shoe is placed inside? | The shoe is sensed by the IR sensor | Function |
-| 3. | What is the budget for shoe polishing machine ? | The budget is around RS 8000 | Constraint |
+| 3. | What is the budget for shoe polishing machine ? | The budget is around RS 4000 | Constraint |
 | 4. | what is the time duration to polish a pair of shoe ? | It takes around 60 to 120 seconds | Constraint |
-| 5. | Is the machine automatic,manual or semiautomatic ? | It is semi automatic | Constraint |
+| 5. | Is the machine automatic,manual or semiautomatic ? | It is semi automatic | objective |
 | 6. | What is the electrical input and power consumption? | The unit will operate on 220–240 V, 50 Hz or a 12 V/24 V DC stepped-down adapter drawing 60–100 W total power | Constraint |
 | 7. | What are the dimensions for the machine? | 500 mm (L) × 350 mm (W) × 300 mm (H) | Constraint |
 | 8. | How does the system removes surface dust before polishing? | Roller brush spins over the shoe surface for the 5 to 10 seconds | Function |
 | 9. | Is the machine beginer friendly ? | yes it is with no manual button pressing or calibration required. | Objective |
-| 10. | what is the weight of the shoe polishing mashine | It is less than 10KG | Constraint |
+| 10. | what is the weight of the shoe polishing mashine | It is less than 5KG | Constraint |
 | 11. | How durable should it be? | It should be long lasting | Objective |
 | 12. | How will polish be applied? | A dispenser or applicator brush transfers polish onto the shoe. | Function |
 | 13. | How will the polish be spread evenly? | A rotating or oscillating brush spreads the polish across the surface | Function |
 | 14. | How will the shine be produced | A soft buffing brush or cloth wheel rubs the surface to a gloss. | Function |
-| 15. | What materials can be used? | Locally available, low-cost materials that resist polish and moisture, such as wood, mild steel, or plastic. | Constraint |
+| 15. | What materials can be used? | Locally available, low-cost materials that resist polish and moisture, such as wood, mild steel, or plastic. | objective |
 | 16. | How will it handle different shoe sizes? | An adjustable holder and brush position that fits different sizes | Constraint |
 | 17. | How does the system generate and transfer mechanical power to the brushes? | Converting electrical energy into rotary motion to drive the brush shafts at the required cleaning speed | Function |
 | 18. | What is the time limit for building it? | It must be designed and completed within the semester | Constraint |
