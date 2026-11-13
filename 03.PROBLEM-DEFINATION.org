@@ -56,7 +56,7 @@ Table 3: Objectives identified
 
 ** Problem definition version 1.1
 
-The objective is to design and develop a shoe polishing system that can polish shoes effectively with minimal manual effort. The system should automatically apply and distribute polish evenly across the entire surface of the shoe, including areas that are difficult to reach manually, and produce a smooth, uniform, and streak-free shine every time. The device should be simple and beginner-friendly so that it can be operated easily without requiring special skills or experience. It should also be designed using durable and reliable materials to withstand regular use and provide long-lasting performance with minimal maintenance. Overall, the system aims to make the shoe-polishing process faster, easier, more consistent, and more convenient while maintaining a good-quality finish.
+The objective is to design and develop a durable, semi-automatic shoe polishing system using low-cost, moisture-resistant materials that requires no manual button pressing or calibration, polishing shoes with minimal manual effort to deliver an even, smooth, and streak-free shine every time.
 
 
 
@@ -77,10 +77,10 @@ Table 4: Identified Constraints
 
 ** Problem definition version 1.2
 
-The objective is to design and develop a semi-automatic shoe polishing system that can polish shoes with minimal manual effort while providing an even, smooth, and streak-free shine across the entire shoe surface. The system should be simple and beginner-friendly, allowing the user to insert the shoe and operate the device without requiring special skills. It should also be durable and reliable enough for repeated and long-term use.
 
-To achieve these objectives, the system must first detect the insertion of the shoe automatically using an IR sensor. Once the shoe is detected, the system should convert electrical energy into rotary motion through suitable motors to drive the brush shafts at appropriate speeds. A high-speed roller brush should remove dust and dirt from the shoe surface before polishing. After cleaning, the system should mechanically dispense a controlled quantity of shoe polish onto the shoe surface to avoid excessive or insufficient application. The polish should then be distributed evenly using rotating or oscillating brushes so that all areas of the shoe receive a uniform coating. Finally, a soft buffing wheel should rub the polished surface to produce a smooth, glossy, and streak-free finish. The complete process should be coordinated automatically to provide consistent polishing with minimum user involvement.
+The objective is to design and develop a durable, semi-automatic shoe polishing system using low-cost, moisture-resistant materials (wood, mild steel, or plastic) that requires no manual button pressing or calibration, polishing shoes with minimal manual effort to deliver an even, streak-free shine every time.
 
+The system must be built within the semester under a ₹4,000 budget, weigh under 5 kg, and fit within 500 × 350 × 300 mm. It will operate on 220–240 V, 50 Hz (or 12 V/24 V DC) at 60–100 W to polish a pair of shoes in 60–120 seconds, with no exposed moving parts for user and shoe safety.
 
 * 3.5 Establish Functions
 
@@ -95,11 +95,10 @@ Table 5: Identified Functions
 | 06 | Buff the shoe surface using soft cloth wheels to achieve a high-gloss finish. |
 
 ** Problem definition version 1.3
+**Problem Definition (Version 1.3)**
 
-The objective is to design and fabricate a semi-automatic shoe polishing system that can polish footwear with minimal manual effort while producing an even, smooth, and streak-free shine across the entire shoe surface. The system should provide consistent polishing results and be simple enough for a beginner to operate without requiring any calibration or special technical knowledge. It should also be durable, reliable, and suitable for long-term use.
+The objective is to design and develop a durable, semi-automatic shoe polishing system using low-cost, moisture-resistant materials (wood, mild steel, or plastic) that requires no manual button pressing or calibration, polishing shoes with minimal manual effort to deliver an even, streak-free shine every time.
 
-The system should detect the placement of the shoe using an IR sensor and automatically initiate the required polishing operations. Electrical energy should be converted into rotary motion using suitable motors to drive the brush shafts at appropriate speeds. The system should first remove dust and loose dirt from the shoe surface using roller brushes within 5 to 10 seconds. After cleaning, a controlled amount of polish should be dispensed onto the footwear. The polish should then be distributed uniformly over the shoe surface using rotating or oscillating brushes. Finally, soft cloth wheels should buff the surface to produce a smooth and glossy finish.
+To achieve this, the system uses an IR sensor to detect shoe placement and converts electrical energy into rotary motion to drive brush shafts across adjustable holders for different shoe sizes. A roller brush spins for 5–10 seconds to remove surface dust, followed by a dispenser/applicator transferring polish, a rotating/oscillating brush spreading it evenly, and a soft buffing brush or cloth wheel producing a gloss.
 
-The complete polishing process should be completed within a cycle time of 60 to 120 seconds per pair of shoes. The total cost of the system should not exceed ₹8,000, and the design and fabrication should be completed within the given academic semester. The machine should weigh less than 10 kg and have maximum outer dimensions of 500 mm in length, 350 mm in width, and 300 mm in height. It should be capable of accommodating standard shoe sizes ranging from UK 6 to UK 11.
-
-The system should operate using a standard 220–240 V AC, 50 Hz supply or a suitable 12 V/24 V DC stepped-down adapter, with a power consumption of approximately 60–100 W. The structure should be fabricated using locally available, durable, and polish- and moisture-resistant materials such as wood, mild steel, or plastic. For safe operation, all moving and rotating components should be properly enclosed or guarded to prevent accidental contact, pinch points, and possible injury to the user or damage to the footwear. The final system should therefore provide a safe, compact, economical, reliable, and easy-to-use solution for automated shoe polishing.
+The system must be built within the semester under a ₹4,000 budget, weigh under 5 kg, and fit within 500 × 350 × 300 mm. It will operate on 220–240 V, 50 Hz (or 12 V/24 V DC) at 60–100 W to polish a pair of shoes in 60–120 seconds, with no exposed moving parts for user and shoe safety.
