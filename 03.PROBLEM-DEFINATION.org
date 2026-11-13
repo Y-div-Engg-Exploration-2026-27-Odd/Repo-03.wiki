@@ -9,7 +9,7 @@ Table 1: Questions and answers
 
 | Sl.No | Questions | Answer | Objective/Function/Constraint |
 | 1. | What is the main goal of the machine? | To polish shoe with very little manual effort | Objective |
-| 2. | How will the shoe polishing machine know when a shoe is placed inside? | The shoe is sensed by the IR sensor | Function |
+| 2. | How will the shoe polishing machine know when a shoe is placed inside? | The shoe is sensed by the  sensor | Function |
 | 3. | What is the budget for shoe polishing machine ? | The budget is around RS 4000 | Constraint |
 | 4. | what is the time duration to polish a pair of shoe ? | It takes around 60 to 120 seconds | Constraint |
 | 5. | Is the machine automatic,manual or semiautomatic ? | It is semi automatic | objective |
