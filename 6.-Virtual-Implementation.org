@@ -37,3 +37,45 @@
 
 * 6.4 Flow Chart
 [[<img width="698" height="1054" alt="Screenshot 2026-11-14 104932" src="https://github.com/user-attachments/assets/e9116577-9548-4edd-a359-aba101558e00" />]]
+
+* 6.5 Bill of Materials (BOM)
+
+
+**  1. Electronic Components
+
+| Sl. No. | Part Name             | Specifications                                      | Quantity |
+|---------+-----------------------+----------------------------------------------------+----------|
+|       1 | ESP32 Development Board | Operating voltage: 3.3V, Wi-Fi and Bluetooth      |        1 |
+|       2 | Dual Channel Relay Module | 2-channel relay module for motor control         |        1 |
+|       3 | IR Sensor Module      | Infrared obstacle detection sensor                 |        1 |
+|       4 | PCB                   | Printed Circuit Board for electronic connections  |        1 |
+|       5 | 12V DC Adapter        | Output voltage: 12V DC                             |        1 |
+|       6 | 5V DC Adapter         | Output voltage: 5V DC                              |        1 |
+|       7 | ON/OFF Switch         | Main power control switch                          |        1 |
+|       8 | Connecting Wires      | Jumper wires and electrical connecting wires       | 1 Set    |
+
+* 2. Mechanical Components
+
+| Sl. No. | Part Name       | Specifications                         | Quantity |
+|---------+-----------------+----------------------------------------+----------|
+|       1 | Axle / Shaft    | Length: 300 mm, Diameter: 20 mm        |        1 |
+|       2 | Roller Brush    | Diameter: 75 mm                        |        2 |
+|       3 | Acrylic Sheet   | Thickness: 6 mm, Size: 1.5 x 1.5 ft   |        5 |
+|       4 | Belt            | Approx. dimensions: 115 x 25 x 5 mm   |        1 |
+|       5 | Ball Bearings   | Supports for rotating shafts           |        3 |
+|       6 | L-Clamps        | Mechanical support and frame mounting  |        6 |
+|       7 | Pulley          | 3D-printed belt drive pulleys           |        2 |
+|       8 | DC Motors       | Motors for rotating polishing brushes   |        2 |
+|       9 | Servo Motor     | 9g micro servo for polish dispenser     |        1 |
+|      10 | Polish Dispenser | 3D-printed dispenser mechanism         |        1 |
+
+* 3. Additional Fabrication Components
+
+| Sl. No. | Part Name       | Specifications                  | Quantity |
+|---------+-----------------+---------------------------------+----------|
+|       1 | Screws and Nuts | Mechanical assembly             | As required |
+|       2 | Motor Mounts    | 3D-printed motor holders        |        2 |
+|       3 | Bearing Holders | Supports for shaft bearings    |        3 |
+|       4 | Wiring Connectors | Electrical connections        | As required |
+
+
