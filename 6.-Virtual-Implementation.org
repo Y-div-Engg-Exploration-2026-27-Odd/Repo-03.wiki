@@ -1,0 +1,39 @@
+* 6.1 2D Sketches of All parts
+** 
+* 6.2 3D Modelling
+** bottom
+[[<img width="734" height="469" alt="image" src="https://github.com/user-attachments/assets/e264fb15-5b15-450d-a3b6-99deb10a5bf5" />]]
+** top
+[[<img width="861" height="421" alt="image" src="https://github.com/user-attachments/assets/4a5b5762-4e5b-4a35-965b-9c80ba9a8fc9" />]]
+** short side 1
+[[<img width="389" height="440" alt="image" src="https://github.com/user-attachments/assets/a85de1e9-0651-4fe2-af6c-23f3ef9d4ada" />]]
+** extended side
+[[<img width="397" height="450" alt="image" src="https://github.com/user-attachments/assets/aea5adc0-5ee3-4da5-92eb-a79e869aa95b" />]]
+** back pannel
+[[<img width="399" height="442" alt="image" src="https://github.com/user-attachments/assets/353568fb-cc2f-42d2-a9cb-e47672554abf" />]]
+** sliding  pannel
+[[<img width="491" height="425" alt="image" src="https://github.com/user-attachments/assets/cb46e9b6-a3f3-463f-a86b-8df305c563b4" />]]
+** box cover for motor pulley system 
+[[<img width="627" height="470" alt="image" src="https://github.com/user-attachments/assets/d7d0486b-8d0f-403b-8293-f3b17a15ac5c" />]]
+** shaft
+[[<img width="617" height="315" alt="image" src="https://github.com/user-attachments/assets/b799ed7c-ca06-484d-a177-d3b6f3aa5637" />]]
+** pulley
+[[<img width="159" height="201" alt="image" src="https://github.com/user-attachments/assets/8ba4d47c-0fd6-4afe-b035-3934c1451c7c" />]]
+** motor 
+[[<img width="270" height="134" alt="image" src="https://github.com/user-attachments/assets/8dfbffcf-8077-47a9-a67e-6dea8cb75778" />]]
+** clamp for motor 
+[[<img width="211" height="209" alt="image" src="https://github.com/user-attachments/assets/f83890df-4116-4bca-920b-d44c02f61de8" />]]
+** belt 
+[[<img width="309" height="212" alt="image" src="https://github.com/user-attachments/assets/873806d7-9b0b-46e3-9b99-35337a8e9081" />]]
+** brushes
+[[<img width="444" height="290" alt="image" src="https://github.com/user-attachments/assets/8739da0c-1d17-4ad5-9785-b1607e77604b" />]]
+** final design 
+[[<img width="594" height="498" alt="image" src="https://github.com/user-attachments/assets/c4d0a7d3-d4e0-4a44-bcb9-336295e61f7d" />]]
+[[<img width="775" height="690" alt="image" src="https://github.com/user-attachments/assets/3c121faa-cfd3-4f04-ac7e-08ccd9b6c263" />]]
+[[<img width="688" height="554" alt="image" src="https://github.com/user-attachments/assets/999b80f9-f4f5-4ba0-9eb6-937a3bd66ab2" />]]
+
+* 6.3 Circuit Diagram
+[[]]
+
+* 6.4 Flow Chart
+[[<img width="698" height="1054" alt="Screenshot 2026-11-14 104932" src="https://github.com/user-attachments/assets/e9116577-9548-4edd-a359-aba101558e00" />]]
