@@ -33,7 +33,7 @@
 [[<img width="688" height="554" alt="image" src="https://github.com/user-attachments/assets/999b80f9-f4f5-4ba0-9eb6-937a3bd66ab2" />]]
 
 * 6.3 Circuit Diagram
-[[]]
+[[<img width="1024" height="839" alt="image" src="https://github.com/user-attachments/assets/233b224f-40a9-4637-b620-70ffed7bf7e1" />]]
 
 * 6.4 Flow Chart
 [[<img width="698" height="1054" alt="Screenshot 2026-11-14 104932" src="https://github.com/user-attachments/assets/e9116577-9548-4edd-a359-aba101558e00" />]]
